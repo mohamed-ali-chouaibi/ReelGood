@@ -1,16 +1,38 @@
-# eeelgood
+# 🎬 ReelGood - Movie Discovery App
 
-A new Flutter project.
+A modern Flutter application for discovering, tracking, and watching movies. Built with a beautiful UI and powered by The Movie Database (TMDB) API.
 
-## Getting Started
+## ✨ Features
 
-This project is a starting point for a Flutter application.
+### 🎥 Movie Discovery
+- Browse trending, popular, and top-rated movies
+- Search movies by title
+- Explore movies by genre
+- View detailed movie information
+- Watch trailers on YouTube
+- See cast, crew, and user reviews
 
-A few resources to get you started if this is your first Flutter project:
+### 📚 Personal Library
+- Create and manage your watchlist
+- Rate movies (1-10 stars)
+- Track watched movies
+- Persistent storage across sessions
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### 🎬 Video Player
+- Play local movies from device storage
+- Full-featured video player with controls
+- Support for MP4, MOV, AVI, MKV formats
+- Play/Pause, seek, and time display
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### 🔐 Authentication
+- User registration and login
+- Persistent authentication
+- Profile management
+- Secure local storage
+
+### 🎨 Modern UI/UX
+- Beautiful gradient design (Blue #4361EE & Purple #7209B7)
+- Smooth animations and transitions
+- Dark theme optimized
+- Responsive layout
+- French language interface
